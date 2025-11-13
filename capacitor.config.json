@@ -1,0 +1,6 @@
+{
+  "appId": "com.notetruco.app",
+  "appName": "Anotador Truco",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
